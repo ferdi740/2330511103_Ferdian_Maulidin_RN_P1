@@ -1,50 +1,21 @@
-# Welcome to your Expo app 👋
+# Laporan Praktikum 1: Dasar-Dasar React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Ini adalah proyek dasar-dasar react native mata kuliah Mobile Programming Multi-Platform.
 
-## Get started
+## Cara Menjalankan Proyek
+1. buka terminal dan cek versi node -v, npm -v, dan git --version
+2. kemudian buat folder baru di terminal tersebut dengan mengetikan npx create-expo-app rn-pertemuan1
+3. kemudian arahkan ke folder tersebut melalui terminal dengan mengetikan cd rn-pertemuan1
+4. Jalankan proyek tersebut dengan mengetikan: `npx expo start`
+5. kemudian scan barcode yang tersedia di terminal melalui apps expo go yang sudah di install di device/HP masing-masing
 
-1. Install dependencies
+## Informasi Lingkungan
+- **Node.js**: v22.18.0
+- **npm**: v10.9.3
+- **Expo CLI**: 54.0.9
 
-   ```bash
-   npm install
-   ```
+## Perangkat Uji
+Proyek ini diuji menggunakan **HP Samsung A35** yang menjalankan aplikasi Expo Go.
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Ringkasan Pembelajaran
+Pada praktikum ini, saya belajar fundamental React Native menggunakan Expo. Saya memahami cara setup proyek, menggunakan komponen dasar seperti View dan Text, serta mengelola state dengan hook useState untuk membuat counter interaktif. Selain itu, saya juga mempraktikkan layouting dengan Flexbox untuk membuat tata letak yang responsif dan menampilkan daftar data secara efisien menggunakan FlatList. Terakhir, saya belajar dasar-dasar debugging dengan console.log dan Dev Menu.
